@@ -20,7 +20,7 @@
   <Category>HomeAutomation: Tools:</Category>
   <WebUI>https://[IP]:[PORT:9443]/admin</WebUI>
   <TemplateURL/>
-  <Icon>https://lh3.googleusercontent.com/rTRWfl713otPTrmafsJ3OLb7I30XS1iBSZyP1WXYXKAlwkTMhihdMw_gDv5ogjEtQ1P6</Icon>
+  <Icon>https://raw.githubusercontent.com/bluegizmo83/DockerXMLs/master/images/blynk-server-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
